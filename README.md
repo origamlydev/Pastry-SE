@@ -12,12 +12,23 @@
 <a href="https://github.com/origamlydev/Pastry/releases">
   <img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/btn-releases.svg" alt="Releases v0.00.1-a" width="236" height="28" />
 </a>
-![Architecture](https://img.shields.io/badge/arch-x86__64-000000?style=flat-square&labelColor=111111)
-![Target](https://img.shields.io/badge/target-UEFI%20%7C%20BIOS%20%7C%20QEMU-000000?style=flat-square&labelColor=111111)
-![Release](https://img.shields.io/badge/snapshot-v0.00.1--a-000000?style=flat-square&labelColor=111111)
-![Theme](https://img.shields.io/badge/theme-Sable%20%23000000-000000?style=flat-square&labelColor=111111)
-![License](https://img.shields.io/badge/license-proprietary-000000?style=flat-square&labelColor=111111)
-
+<p align="center">
+  <a href="#architecture">
+    <img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/nav-architecture.svg" alt="Architecture" height="28" />
+  </a>
+  <a href="#requirements">
+    <img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/nav-requirements.svg" alt="Requirements" height="28" />
+  </a>
+  <a href="#quick-start">
+    <img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/nav-quickstart.svg" alt="Quick Start" height="28" />
+  </a>
+  <a href="#controls">
+    <img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/nav-controls.svg" alt="Controls" height="28" />
+  </a>
+  <a href="#status--roadmap">
+    <img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/nav-roadmap.svg" alt="Status & Roadmap" height="28" />
+  </a>
+</p>
 <br />
 
 [Architecture](#architecture) · [Requirements](#requirements) · [Quick Start](#quick-start) · [Controls](#controls) · [Status & Roadmap](#status--roadmap)
