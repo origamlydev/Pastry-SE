@@ -1,7 +1,7 @@
 <div align="center">
 
 # PASTRY SE
-**Partition & System Entry · Studio Edition** · *by Origamly*
+**Partition & System Entry | Studio Edition** · *by Origamly*
 
 <br />
 
@@ -47,10 +47,10 @@
 
 ## About Pastry SE
 
-**Pastry SE** stands for **Partition & System Entry — Studio Edition**, a proprietary system software line built by **Origamly**.
+**Pastry SE** stands for **Partition & System Entry | Studio Edition**, a proprietary system software line built by **Origamly**.
 
-- **Pastry (Partition & System Entry):** The core pre-boot layer and entry picker that runs before operating system handoff. It is responsible for discovering bootable volumes, verifying integrity, recovering relocated targets, and presenting entries on a high-contrast **`#000000` Sable** surface.
-- **SE (Studio Edition):** The extended edition label that distinguishes this repository and its upcoming control layer from unrelated projects. Beyond the pre-boot picker itself, **Studio Edition** defines the broader ecosystem for curating visual layouts, behavior presets, and structured component tiers (**Mod**, **Bundle**, and **Edition**) while keeping the core pre-boot boundary clean and isolated.
+- **Pastry (Partition & System Entry):** The core pre-boot layer and entry picker that runs before operating system handoff. It discovers bootable volumes, verifies integrity, recovers relocated targets, and presents entries on a **`#000000` Sable** surface.
+- **SE (Studio Edition):** The edition suffix that separates this repository and its control layer from unrelated projects. Beyond the pre-boot picker itself, **Studio Edition** frames the ecosystem for layouts, behavior presets, and structured component tiers (**Mod**, **Bundle**, and **Edition**) while keeping the pre-boot boundary isolated.
 
 > **Evaluation notice:** `v0.00.x` builds are foundational engineering snapshots. Always verify release digests and back up existing partitions before writing to physical media.
 
@@ -130,11 +130,11 @@ The `v0.00.x` line tracks the step-by-step evolution of Pastry SE from a minimal
 
 ### Release History (`v0.00.x`)
 
-- **[`v0.00.1 SS A` (Snapshot A)](https://github.com/origamlydev/Pastry/releases#release-v0.00.1-Snapshot-A)** — Established the initial **Sable (`#000000`)** default interface, basic `EFI/BOOT` configuration and recovery layout, and safe target installation guards requiring explicit confirmation and dry-run validation before writing to any destination drive. Shipped as a `77,824`-byte verified ISO package with its `SHA-256` checksum, documentation, and proprietary license.
-- **[`v0.00.1 SS B` (Snapshot B)](https://github.com/origamlydev/Pastry/releases#release-v0.00.1-Snapshot-B)** — Upgraded `BOOTX64.EFI` into an `x86_64` UEFI runtime payload that initializes high-contrast white-on-black Sable output cleanly without reboot looping. Expanded configuration support for selectable boot and recovery entries, automatic path healing, digest verification (`SHA-256` + `FNV-1a`), and status tags (`[CFG]`, `[AUTO]`, `[HEALED]`, `[LKG]`, `[RECOVERY]`) inside a `79,872`-byte release bundle.
-- **[`v0.00.1 SS C` (Snapshot C)](https://github.com/origamlydev/Pastry/releases#release-v0.00.1-Snapshot-C)** — Replaced crowded ASCII borders with a centered Sable presentation and introduced a live UEFI keyboard event loop supporting diagnostics, status/recovery polling, target inspection, and clean return handling with zero reboot looping. Refined configuration and verification policies into schema `v3` within the same clean 4-file `79,872`-byte release bundle.
-- **[`v0.00.1 SS D` (Snapshot D)](https://github.com/origamlydev/Pastry/releases#release-v0.00.1-Snapshot-D)** — Transitioned the pre-boot layer to a native `x86_64` UEFI C runtime with real filesystem probing (`EFI_SIMPLE_FILE_SYSTEM_PROTOCOL`), live 64-bit `FNV-1a` configuration hashing from disk, and real-time probe results inside the diagnostics view. Added automated path healing, multi-entry keyboard navigation, and fallback resolution across primary, last-known-good, and recovery targets.
-- **[`v0.00.1 Super X` (Latest)](https://github.com/origamlydev/Pastry/releases)** — Delivered a zero-header, double-buffered `x86_64` UEFI GOP graphical boot picker over a `#000000` canvas. Introduced a centered horizontal OS dock (`Windows`, `macOS`, `Linux`, `PastryOS`) with wrap-around navigation, active entry card and upward-arrow badge, bottom circular power controls, ESP/filesystem chainloading, auxiliary toggles, diagnostics overlay, schema validation, and verified `SHA-256` / `FNV-1a-64` artifacts with QEMU boot verification.
+- **[`v0.00.1 SS A` (Snapshot A)](https://github.com/origamlydev/Pastry/releases#release-v0.00.1-Snapshot-A)** | Established the initial **Sable (`#000000`)** default interface, basic `EFI/BOOT` configuration and recovery layout, and safe target installation guards requiring explicit confirmation and dry-run validation before writing to any destination drive. Shipped as a `77,824`-byte verified ISO package with its `SHA-256` checksum, documentation, and proprietary license.
+- **[`v0.00.1 SS B` (Snapshot B)](https://github.com/origamlydev/Pastry/releases#release-v0.00.1-Snapshot-B)** | Upgraded `BOOTX64.EFI` into an `x86_64` UEFI runtime payload that initializes high-contrast white-on-black Sable output cleanly without reboot looping. Expanded configuration support for selectable boot and recovery entries, automatic path healing, digest verification (`SHA-256` + `FNV-1a`), and status tags (`[CFG]`, `[AUTO]`, `[HEALED]`, `[LKG]`, `[RECOVERY]`) inside a `79,872`-byte release bundle.
+- **[`v0.00.1 SS C` (Snapshot C)](https://github.com/origamlydev/Pastry/releases#release-v0.00.1-Snapshot-C)** | Replaced crowded ASCII borders with a centered Sable presentation and introduced a live UEFI keyboard event loop supporting diagnostics, status/recovery polling, target inspection, and clean return handling with zero reboot looping. Refined configuration and verification policies into schema `v3` within the same clean 4-file `79,872`-byte release bundle.
+- **[`v0.00.1 SS D` (Snapshot D)](https://github.com/origamlydev/Pastry/releases#release-v0.00.1-Snapshot-D)** | Transitioned the pre-boot layer to a native `x86_64` UEFI C runtime with real filesystem probing (`EFI_SIMPLE_FILE_SYSTEM_PROTOCOL`), live 64-bit `FNV-1a` configuration hashing from disk, and real-time probe results inside the diagnostics view. Added automated path healing, multi-entry keyboard navigation, and fallback resolution across primary, last-known-good, and recovery targets.
+- **[`v0.00.1 Super X` (Latest)](https://github.com/origamlydev/Pastry/releases)** | Delivered a zero-header, double-buffered `x86_64` UEFI GOP graphical boot picker over a `#000000` canvas. Introduced a centered horizontal OS dock (`Windows`, `macOS`, `Linux`, `PastryOS`) with wrap-around navigation, active entry card and upward-arrow badge, bottom circular power controls, ESP/filesystem chainloading, auxiliary toggles, diagnostics overlay, schema validation, and verified `SHA-256` / `FNV-1a-64` artifacts with QEMU boot verification.[cite: 4, 5, 6, 7, 8]
 
 ### Planned Work
 - Expanded compatibility across UEFI firmware revisions, hybrid partition tables, and high-DPI framebuffers within the `32 MB` baseline.
@@ -159,4 +159,3 @@ Submit reports via **Origamly** official channels with:
 <sub>Proprietary software. Copying, modification, redistribution, reverse engineering, or public reuse without prior written permission is prohibited. See [`LICENSE`](LICENSE).</sub>
 
 </div>
-````[cite: 4, 5, 6, 7, 8]
