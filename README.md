@@ -10,7 +10,7 @@
 <br /><br />
 
 <a href="https://github.com/origamlydev/Pastry/releases">
-  <img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/btn-releases.svg" alt="Releases v0.00.1-a" width="236" height="28" />
+  <img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/btn-releases.svg" alt="View Releases" width="210" height="44" />
 </a>
 <p align="center">
   <a href="#architecture">
