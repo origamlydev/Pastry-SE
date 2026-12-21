@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="28" viewBox="0 0 136 28" role="img" aria-label="Status and Roadmap">
+  <rect x="0.5" y="0.5" width="135" height="27" fill="#09090b" stroke="#27272a" stroke-width="1" />
+  <rect x="1" y="1" width="2" height="26" fill="#52525b" />
+  <text x="70" y="17.5" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.4">Status &amp; Roadmap</text>
+</svg>
