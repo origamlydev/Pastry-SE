@@ -1,17 +1,27 @@
 <div align="center">
 
-# PASTRY
-**Partition & System Entry** · *by Origamly*
+# PASTRY SE
+**Partition & System Entry · Studio Edition** · *by Origamly*
 
 <br />
 
-<img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/super-x-boot.png" alt="Pastry v0.00.1 Super X Boot Screen" width="900" />
+<img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/super-x-boot.png" alt="Pastry SE v0.00.x Boot Screen" width="900" />
 
 <br /><br />
 
 <a href="https://github.com/origamlydev/Pastry/releases">
-  <img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/btn-releases.svg" alt="View Releases" width="210" height="44" />
+  <img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/btn-releases.svg" alt="Releases v0.00.x" width="236" height="28" />
 </a>
+
+<br />
+
+<img src="https://img.shields.io/badge/arch-x86__64-000000?style=flat-square&labelColor=111111" alt="Architecture" />
+<img src="https://img.shields.io/badge/target-UEFI%20%7C%20BIOS%20%7C%20QEMU-000000?style=flat-square&labelColor=111111" alt="Target" />
+<img src="https://img.shields.io/badge/release-v0.00.x-000000?style=flat-square&labelColor=111111" alt="Release" />
+<img src="https://img.shields.io/badge/theme-Sable%20%23000000-000000?style=flat-square&labelColor=111111" alt="Theme" />
+<img src="https://img.shields.io/badge/license-proprietary-000000?style=flat-square&labelColor=111111" alt="License" />
+
+<br /><br />
 
 <p align="center">
   <a href="#architecture">
@@ -26,21 +36,23 @@
   <a href="#controls">
     <img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/nav-controls.svg" alt="Controls" height="28" />
   </a>
-  <a href="#status--roadmap">
+  <a href="#history--roadmap">
     <img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/nav-roadmap.svg" alt="Status & Roadmap" height="28" />
   </a>
 </p>
-<br />
-
-[Architecture](#architecture) · [Requirements](#requirements) · [Quick Start](#quick-start) · [Controls](#controls) · [Status & Roadmap](#status--roadmap)
 
 </div>
 
 ---
 
-**Pastry** is a proprietary pre-boot manager and entry picker built by **Origamly**. Designed to run before operating system handoff, `pastry-v0.00.1-snapshot-a.iso` presents boot targets inside a pure `#000000` **Sable** interface—trading cosmetic noise for deterministic parsing, automated path recovery, and strict integrity verification.
+## About Pastry SE
 
-> **Evaluation notice:** `v0.00.1` snapshots are foundational engineering builds. Always verify release digests and back up existing partitions before writing to physical media.
+**Pastry SE** stands for **Partition & System Entry — Studio Edition**, a proprietary system software line built by **Origamly**.
+
+- **Pastry (Partition & System Entry):** The core pre-boot layer and entry picker that runs before operating system handoff. It is responsible for discovering bootable volumes, verifying integrity, recovering relocated targets, and presenting entries on a high-contrast **`#000000` Sable** surface.
+- **SE (Studio Edition):** The extended edition label that distinguishes this repository and its upcoming control layer from unrelated projects. Beyond the pre-boot picker itself, **Studio Edition** defines the broader ecosystem for curating visual layouts, behavior presets, and structured component tiers (**Mod**, **Bundle**, and **Edition**) while keeping the core pre-boot boundary clean and isolated.
+
+> **Evaluation notice:** `v0.00.x` builds are foundational engineering snapshots. Always verify release digests and back up existing partitions before writing to physical media.
 
 ---
 
@@ -71,19 +83,19 @@ Every startup cycle passes through three isolated stages before transferring con
 ## Quick Start
 
 ### 1. Verify Checksum
-Confirm `pastry-v0.00.1-snapshot-a.iso` matches its accompanying `.sha256` file before booting:
+Confirm the downloaded `v0.00.x` ISO matches its accompanying `.sha256` file before booting:
 
 ```bash
 # Linux / macOS
-sha256sum -c pastry-v0.00.1-snapshot-a.iso.sha256
+sha256sum -c pastry-v0.00.x.iso.sha256
 ```
 
 <details>
 <summary><b>Windows (PowerShell)</b></summary>
 
 ```powershell
-Get-FileHash .\pastry-v0.00.1-snapshot-a.iso -Algorithm SHA256
-Get-Content .\pastry-v0.00.1-snapshot-a.iso.sha256
+Get-FileHash .\pastry-v0.00.x.iso -Algorithm SHA256
+Get-Content .\pastry-v0.00.x.iso.sha256
 ```
 
 </details>
@@ -92,10 +104,10 @@ Get-Content .\pastry-v0.00.1-snapshot-a.iso.sha256
 
 **QEMU:**
 ```bash
-qemu-system-x86_64 -m 32M -cdrom pastry-v0.00.1-snapshot-a.iso -boot d -no-reboot
+qemu-system-x86_64 -m 32M -cdrom pastry-v0.00.x.iso -boot d -no-reboot
 ```
 
-**Physical Media:** Write the image to an explicit, non-system USB or EFI test volume, then select it from your firmware boot menu. Pastry initializes directly into the **Sable (`#000000`)** picker.
+**Physical Media:** Write the image to an explicit, non-system USB or EFI test volume, then select it from your firmware boot menu. Pastry SE initializes directly into the **Sable (`#000000`)** picker.
 
 ---
 
@@ -112,20 +124,26 @@ qemu-system-x86_64 -m 32M -cdrom pastry-v0.00.1-snapshot-a.iso -boot d -no-reboo
 
 ---
 
-## Status & Roadmap
+## History & Roadmap
 
-**Current Scope (`v0.00.x`)**
-- Active engineering snapshots focused on pre-boot determinism, configuration parsing, and self-healing paths.
-- Hardware evaluation may still show variance across UEFI implementations, GOP resolution tables, and slow removable controllers; manual rescan (`r`) or explicit entries remain available when bounded scanning skips non-standard layouts.
+The `v0.00.x` line tracks the step-by-step evolution of Pastry SE from a minimal pre-boot baseline into a graphical UEFI boot picker. Full artifacts, checksums, and release notes are published on the [**Releases page**](https://github.com/origamlydev/Pastry/releases).
 
-**Planned Work**
+### Release History (`v0.00.x`)
+
+- **[`v0.00.1 SS A` (Snapshot A)](https://github.com/origamlydev/Pastry/releases#release-v0.00.1-Snapshot-A)** — Established the initial **Sable (`#000000`)** default interface, basic `EFI/BOOT` configuration and recovery layout, and safe target installation guards requiring explicit confirmation and dry-run validation before writing to any destination drive. Shipped as a `77,824`-byte verified ISO package with its `SHA-256` checksum, documentation, and proprietary license.
+- **[`v0.00.1 SS B` (Snapshot B)](https://github.com/origamlydev/Pastry/releases#release-v0.00.1-Snapshot-B)** — Upgraded `BOOTX64.EFI` into an `x86_64` UEFI runtime payload that initializes high-contrast white-on-black Sable output cleanly without reboot looping. Expanded configuration support for selectable boot and recovery entries, automatic path healing, digest verification (`SHA-256` + `FNV-1a`), and status tags (`[CFG]`, `[AUTO]`, `[HEALED]`, `[LKG]`, `[RECOVERY]`) inside a `79,872`-byte release bundle.
+- **[`v0.00.1 SS C` (Snapshot C)](https://github.com/origamlydev/Pastry/releases#release-v0.00.1-Snapshot-C)** — Replaced crowded ASCII borders with a centered Sable presentation and introduced a live UEFI keyboard event loop supporting diagnostics, status/recovery polling, target inspection, and clean return handling with zero reboot looping. Refined configuration and verification policies into schema `v3` within the same clean 4-file `79,872`-byte release bundle.
+- **[`v0.00.1 SS D` (Snapshot D)](https://github.com/origamlydev/Pastry/releases#release-v0.00.1-Snapshot-D)** — Transitioned the pre-boot layer to a native `x86_64` UEFI C runtime with real filesystem probing (`EFI_SIMPLE_FILE_SYSTEM_PROTOCOL`), live 64-bit `FNV-1a` configuration hashing from disk, and real-time probe results inside the diagnostics view. Added automated path healing, multi-entry keyboard navigation, and fallback resolution across primary, last-known-good, and recovery targets.
+- **[`v0.00.1 Super X` (Latest)](https://github.com/origamlydev/Pastry/releases)** — Delivered a zero-header, double-buffered `x86_64` UEFI GOP graphical boot picker over a `#000000` canvas. Introduced a centered horizontal OS dock (`Windows`, `macOS`, `Linux`, `PastryOS`) with wrap-around navigation, active entry card and upward-arrow badge, bottom circular power controls, ESP/filesystem chainloading, auxiliary toggles, diagnostics overlay, schema validation, and verified `SHA-256` / `FNV-1a-64` artifacts with QEMU boot verification.
+
+### Planned Work
 - Expanded compatibility across UEFI firmware revisions, hybrid partition tables, and high-DPI framebuffers within the `32 MB` baseline.
 - Remote pre-boot display and keyboard relay over serial, USB, or local network links.
 - Stronger policy controls and persistent last-known-good (`[LKG]`) state across reboots.
 
-**Reporting Issues**
+### Reporting Issues
 Submit reports via **Origamly** official channels with:
-- Exact release tag (`v0.00.1 Snapshot A`) and verified `SHA-256` match
+- Exact `v0.00.x` build tag and verified `SHA-256` match
 - Environment details (`QEMU` flags or physical CPU, UEFI/BIOS mode, storage type)
 - Status tags (`[CFG]`, `[AUTO]`, `[HEALED]`, `[LKG]`, `[RECOVERY]`) from `e` / `d` and steps to reproduce
 
@@ -133,7 +151,7 @@ Submit reports via **Origamly** official channels with:
 
 <div align="center">
 
-<sub>`pastry` · `origamly` · `xpilar` · `boot-manager` · `uefi` · `bootloader` · `pre-boot` · `qemu`</sub>
+<sub>`pastry-se` · `origamly` · `xpilar` · `boot-manager` · `uefi` · `bootloader` · `pre-boot` · `qemu`</sub>
 
 <br />
 
@@ -141,3 +159,4 @@ Submit reports via **Origamly** official channels with:
 <sub>Proprietary software. Copying, modification, redistribution, reverse engineering, or public reuse without prior written permission is prohibited. See [`LICENSE`](LICENSE).</sub>
 
 </div>
+````[cite: 4, 5, 6, 7, 8]
