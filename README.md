@@ -9,6 +9,12 @@
 
 <br /><br />
 
+<a href="https://github.com/origamlydev/Pastry/releases">
+  <img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/btn-releases.svg" alt="View Releases" width="210" height="44" />
+</a>
+
+<br /><br />
+
 ![Architecture](https://img.shields.io/badge/arch-x86__64-000000?style=flat-square&labelColor=111111)
 ![Target](https://img.shields.io/badge/target-UEFI%20%7C%20BIOS%20%7C%20QEMU-000000?style=flat-square&labelColor=111111)
 ![Release](https://img.shields.io/badge/snapshot-v0.00.1--a-000000?style=flat-square&labelColor=111111)
